@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8fafc; }
+@media print {
+  button, input[type="range"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
